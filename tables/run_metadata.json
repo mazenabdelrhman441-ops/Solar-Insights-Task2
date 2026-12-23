@@ -1,0 +1,27 @@
+{
+  "run_utc": "2026-12-23T02:23:43.749693+00:00",
+  "python": "3.15.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "pandas": "3.1.0",
+  "timings_s": {
+    "data_prep_s": 2.21,
+    "feature_engineering_s": 6.72,
+    "modeling_s": 29.64,
+    "statistics_s": 9.17,
+    "figures_s": 6.82,
+    "total_s": 54.55,
+    "report_s": 2.03,
+    "presentation_s": 0.53,
+    "notebook_s": 1.98,
+    "total_with_docs_s": 59.63
+  },
+  "n_figures": 17,
+  "prepared_shape": [
+    38876,
+    42
+  ],
+  "model_frame_shape": [
+    38771,
+    76
+  ]
+}

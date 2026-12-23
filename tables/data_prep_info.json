@@ -1,0 +1,239 @@
+{
+  "satellite": {
+    "raw_shape": [
+      38876,
+      12
+    ],
+    "raw_columns": [
+      "timestamp",
+      "v_in_0",
+      "c_in_0",
+      "v_in_1",
+      "c_in_1",
+      "Panel1_Voltage_V",
+      "Panel1_Current_A",
+      "Panel1_Power_W",
+      "Panel2_Voltage_V",
+      "Panel2_Current_A",
+      "Panel2_Power_W",
+      "Total_Solar_Power_W"
+    ],
+    "missing_raw": 0,
+    "duplicate_rows_raw": 0,
+    "duplicate_timestamps_raw": 0,
+    "monotonic": true,
+    "step_counts": {
+      "0 days 00:01:00": 38875
+    },
+    "n_rows": 38876,
+    "start": "2024-05-01T00:00:00+00:00",
+    "end": "2024-05-27T23:55:00+00:00",
+    "expected_1min_rows": 38876,
+    "expected_full_27day_rows": 38880,
+    "missing_tail_minutes": 4,
+    "negative_values_raw": 0,
+    "consistency": {
+      "panel1_power_identity_max_abs_err_w": 4.6887489446589825e-09,
+      "panel1_voltage_scaling_max_abs_err_v": 5.00000006675716e-10,
+      "panel1_current_scaling_max_abs_err_a": 5.000000413701855e-10,
+      "panel2_power_identity_max_abs_err_w": 4.635815731290904e-09,
+      "panel2_voltage_scaling_max_abs_err_v": 5.000000136146099e-10,
+      "panel2_current_scaling_max_abs_err_a": 5.000000413701855e-10,
+      "total_sum_max_abs_err_w": 1.0000005268295808e-09
+    },
+    "n_eclipse": 19433,
+    "n_sunlit": 19443,
+    "sunlit_fraction": 0.5001286140549439,
+    "zero_power_rows": 19433,
+    "clock_rule_mismatches": 259,
+    "clock_rule_accuracy": 0.9933377919539047,
+    "night_voltage_p1_range_v": [
+      0.027685157,
+      0.068800776
+    ],
+    "night_voltage_p2_range_v": [
+      0.032004694,
+      0.068284834
+    ],
+    "sunlit_voltage_p1_range_v": [
+      7.616334445,
+      8.447908425
+    ],
+    "sunlit_power_min_w": 3.25886264,
+    "sunlit_power_max_w": 5.700146146,
+    "n_sun_runs": 432,
+    "sun_run_lengths": {
+      "44": 99,
+      "45": 231,
+      "46": 102
+    },
+    "eclipse_run_lengths": {
+      "1": 1,
+      "40": 1,
+      "44": 104,
+      "45": 226,
+      "46": 101
+    },
+    "orbit_period_mean_min": 89.99767981438515,
+    "orbit_period_median_min": 90.0,
+    "orbit_period_min_max": [
+      89.0,
+      91.0
+    ],
+    "n_orbits_complete": 431
+  },
+  "weather": {
+    "raw_shape": [
+      8641,
+      25
+    ],
+    "raw_columns": [
+      "time (yyyy-MM-dd'T'HH:mm:ss'Z')",
+      "P1 (Protons/cm^2 - s^-1 - sr)",
+      "P5 (Protons/cm^2 - s^-1 - sr)",
+      "P10 (Protons/cm^2 - s^-1 - sr)",
+      "P30 (Protons/cm^2 - s^-1 - sr)",
+      "P50 (Protons/cm^2 - s^-1 - sr)",
+      "P100 (Protons/cm^2 - s^-1 - sr)",
+      "E_8 (Electrons/cm^2 - s^-1 - sr)",
+      "E2_0 (Electrons/cm^2 - s^-1 - sr)",
+      "E4_0 (Electrons/cm^2 - s^-1 - sr)",
+      "Proton density (particles/cm\u00b3)",
+      "Proton Temp (Kelvin)",
+      "SW_density (p/cc)",
+      "SW_speed (km/s)",
+      "SW_temperature (K)",
+      "AE",
+      "AL",
+      "AU",
+      "SYM_D",
+      "SYM_H",
+      "ASY_D",
+      "ASY_H",
+      "BGSEc._1 (nT)",
+      "BGSEc._2 (nT)",
+      "BGSEc._3 (nT)"
+    ],
+    "n_raw_rows": 8641,
+    "n_untimestamped_rows": 868,
+    "untimestamped_nonnull_counts": {
+      "proton_density_p_cc": 867,
+      "proton_temp_k": 867,
+      "sw_density_p_cc": 868,
+      "sw_speed_km_s": 868,
+      "sw_temperature_k": 868,
+      "ae_nt": 867,
+      "al_nt": 867,
+      "au_nt": 867,
+      "sym_d_nt": 867,
+      "sym_h_nt": 867,
+      "asy_d_nt": 867,
+      "asy_h_nt": 867,
+      "b_gse_x_nt": 867,
+      "b_gse_y_nt": 867,
+      "b_gse_z_nt": 867
+    },
+    "untimestamped_rows_with_15_values": 867,
+    "untimestamped_rows_with_3_values": 1,
+    "n_timestamped_rows": 7773,
+    "start": "2024-05-01T00:00:00+00:00",
+    "end": "2024-05-27T23:55:00+00:00",
+    "duplicate_timestamps": 0,
+    "monotonic": true,
+    "expected_5min_rows": 7776,
+    "missing_5min_timestamps": [
+      "2024-05-01T08:30:00+00:00",
+      "2024-05-01T08:35:00+00:00",
+      "2024-05-01T09:00:00+00:00"
+    ],
+    "sentinel_counts": {
+      "p1": 4,
+      "p5": 4,
+      "p10": 4,
+      "p30": 4,
+      "p50": 4,
+      "p100": 4,
+      "e_8": 7773,
+      "e2_0": 2,
+      "e4_0": 7773,
+      "proton_density_p_cc": 292,
+      "proton_temp_k": 292,
+      "sw_density_p_cc": 0,
+      "sw_speed_km_s": 0,
+      "sw_temperature_k": 0,
+      "ae_nt": 0,
+      "al_nt": 0,
+      "au_nt": 0,
+      "sym_d_nt": 0,
+      "sym_h_nt": 0,
+      "asy_d_nt": 0,
+      "asy_h_nt": 0,
+      "b_gse_x_nt": 0,
+      "b_gse_y_nt": 0,
+      "b_gse_z_nt": 0
+    },
+    "sentinel_total_cells": 16156,
+    "rows_with_any_sentinel": 7773,
+    "all_invalid_columns": [
+      "e_8",
+      "e4_0"
+    ],
+    "missing_cells_after_sentinel_removal": {
+      "p1": 7,
+      "p5": 7,
+      "p10": 7,
+      "p30": 7,
+      "p50": 7,
+      "p100": 7,
+      "e2_0": 5,
+      "proton_density_p_cc": 295,
+      "proton_temp_k": 295,
+      "sw_density_p_cc": 3,
+      "sw_speed_km_s": 3,
+      "sw_temperature_k": 3,
+      "ae_nt": 3,
+      "al_nt": 3,
+      "au_nt": 3,
+      "sym_d_nt": 3,
+      "sym_h_nt": 3,
+      "asy_d_nt": 3,
+      "asy_h_nt": 3,
+      "b_gse_x_nt": 3,
+      "b_gse_y_nt": 3,
+      "b_gse_z_nt": 3
+    },
+    "missing_cells_after_short_gap_interpolation": {
+      "p1": 0,
+      "p5": 0,
+      "p10": 0,
+      "p30": 0,
+      "p50": 0,
+      "p100": 0,
+      "e2_0": 0,
+      "proton_density_p_cc": 37,
+      "proton_temp_k": 37,
+      "sw_density_p_cc": 0,
+      "sw_speed_km_s": 0,
+      "sw_temperature_k": 0,
+      "ae_nt": 0,
+      "al_nt": 0,
+      "au_nt": 0,
+      "sym_d_nt": 0,
+      "sym_h_nt": 0,
+      "asy_d_nt": 0,
+      "asy_h_nt": 0,
+      "b_gse_x_nt": 0,
+      "b_gse_y_nt": 0,
+      "b_gse_z_nt": 0
+    },
+    "n_columns_final": 22,
+    "final_shape": [
+      7776,
+      22
+    ]
+  },
+  "prepared_shape": [
+    38876,
+    42
+  ]
+}

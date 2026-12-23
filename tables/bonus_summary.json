@@ -1,0 +1,241 @@
+{
+  "storm_window": {
+    "start": "2024-05-10 18:00",
+    "end": "2024-05-13 12:00",
+    "sym_h_min_nt": -497.0,
+    "sw_speed_max_km_s": 996.5,
+    "p5_max_pfu": 1288.216796875,
+    "ae_max_nt": 3540.2,
+    "sunlit_rows": 1984
+  },
+  "quiet_window": {
+    "definition": "SYM-H > -20 nT and SW speed < 500 km/s",
+    "sunlit_rows": 7166
+  },
+  "conditions": {
+    "total_solar_power_w": {
+      "mean_storm": 4.428806883453125,
+      "mean_quiet": 4.426161033254116,
+      "diff_storm_minus_quiet": 0.002645850199008315,
+      "ci95_low": -0.012922944231369958,
+      "ci95_high": 0.018214644629386587,
+      "welch_p": 0.738994884058744,
+      "mannwhitney_p": 0.8242326691308068,
+      "cohen_d": 0.008422203268960713,
+      "cliffs_delta": 0.0032533502741440845,
+      "relative_diff_pct": 0.059777540381604335,
+      "tost_p_value": 8.502816127009857e-08,
+      "equivalent_within_1pct": true,
+      "bh_q_value": 0.8570142686894788
+    },
+    "panel1_power_w": {
+      "mean_storm": 2.4062474145090724,
+      "mean_quiet": 2.4026698591493165,
+      "diff_storm_minus_quiet": 0.0035775553597559018,
+      "ci95_low": -0.008501443438735367,
+      "ci95_high": 0.01565655415824717,
+      "welch_p": 0.5614677712878415,
+      "mannwhitney_p": 0.8991860021462863,
+      "cohen_d": 0.014743068307468027,
+      "cliffs_delta": 0.001855761526203592,
+      "relative_diff_pct": 0.14889916507391332,
+      "tost_p_value": 0.0004561837372111319,
+      "equivalent_within_1pct": true,
+      "bh_q_value": 0.8570142686894788
+    },
+    "panel2_power_w": {
+      "mean_storm": 2.022559468932964,
+      "mean_quiet": 2.0234911740974044,
+      "diff_storm_minus_quiet": -0.0009317051644406327,
+      "ci95_low": -0.011069864331662488,
+      "ci95_high": 0.009206454002781223,
+      "welch_p": 0.8570142686894788,
+      "mannwhitney_p": 0.8679616983445515,
+      "cohen_d": -0.00456106663255006,
+      "cliffs_delta": -0.002435194646763894,
+      "relative_diff_pct": -0.04604443925268059,
+      "tost_p_value": 9.617665787220453e-05,
+      "equivalent_within_1pct": true,
+      "bh_q_value": 0.8570142686894788
+    },
+    "panel_ratio_p2_p1": {
+      "mean_storm": 0.8495017711127207,
+      "mean_quiet": 0.8511073646952894,
+      "diff_storm_minus_quiet": -0.0016055935825686207,
+      "ci95_low": -0.007782649513390595,
+      "ci95_high": 0.004571462348253353,
+      "welch_p": 0.6103358191899514,
+      "mannwhitney_p": 0.8782888154753171,
+      "cohen_d": -0.012906016751951485,
+      "cliffs_delta": -0.00224317565925114,
+      "relative_diff_pct": -0.1886475959638124,
+      "tost_p_value": 0.014228574585216314,
+      "equivalent_within_1pct": true,
+      "bh_q_value": 0.8570142686894788
+    },
+    "panel1_voltage_v": {
+      "mean_storm": 8.005048427810989,
+      "mean_quiet": 7.999890563223695,
+      "diff_storm_minus_quiet": 0.005157864587293837,
+      "ci95_low": 0.00020531154033305403,
+      "ci95_high": 0.01011041763425462,
+      "welch_p": 0.04123451930246954,
+      "mannwhitney_p": 0.04565030602109369,
+      "cohen_d": 0.051510038264877746,
+      "cliffs_delta": 0.029274806883761162,
+      "relative_diff_pct": 0.06447418932210225,
+      "tost_p_value": 4.2338523321557125e-171,
+      "equivalent_within_1pct": true,
+      "bh_q_value": 0.3298761544197563
+    },
+    "panel2_voltage_v": {
+      "mean_storm": 8.101562075220766,
+      "mean_quiet": 8.099021709828914,
+      "diff_storm_minus_quiet": 0.002540365391851651,
+      "ci95_low": -0.002388340289420957,
+      "ci95_high": 0.007469071073124259,
+      "welch_p": 0.31228753971472295,
+      "mannwhitney_p": 0.4077062801535505,
+      "cohen_d": 0.0256074009106644,
+      "cliffs_delta": 0.012127300288999221,
+      "relative_diff_pct": 0.03136632401872293,
+      "tost_p_value": 4.933388956224834e-187,
+      "equivalent_within_1pct": true,
+      "bh_q_value": 0.8570142686894788
+    },
+    "panel1_current_a": {
+      "mean_storm": 0.3005878987091734,
+      "mean_quiet": 0.3003444988598939,
+      "diff_storm_minus_quiet": 0.00024339984927951308,
+      "ci95_low": -0.0012535294175583913,
+      "ci95_high": 0.0017403291161174174,
+      "welch_p": 0.7498909654020421,
+      "mannwhitney_p": 0.8617383718053607,
+      "cohen_d": 0.00808645513291303,
+      "cliffs_delta": -0.002551109405526053,
+      "relative_diff_pct": 0.08104022221264501,
+      "tost_p_value": 0.0001524115677213015,
+      "equivalent_within_1pct": true,
+      "bh_q_value": 0.8570142686894788
+    },
+    "panel2_current_a": {
+      "mean_storm": 0.24964388522681452,
+      "mean_quiet": 0.24983998739757185,
+      "diff_storm_minus_quiet": -0.0001961021707573285,
+      "ci95_low": -0.00143413527694245,
+      "ci95_high": 0.001041930935427793,
+      "welch_p": 0.7561459326395883,
+      "mannwhitney_p": 0.8318814568824456,
+      "cohen_d": -0.007856046835396988,
+      "cliffs_delta": -0.0031095822116986582,
+      "relative_diff_pct": -0.07849110656784894,
+      "tost_p_value": 0.00013519090173319537,
+      "equivalent_within_1pct": true,
+      "bh_q_value": 0.8570142686894788
+    }
+  },
+  "max_abs_correlation": 0.00772868170473364,
+  "min_correlation_bh_q": 0.8755150821211393,
+  "max_abs_lag_correlation": 0.01393661643565794,
+  "min_lag_bh_q": 0.9499618293823866,
+  "panel_correlation_sunlit": {
+    "subset": "All sunlit",
+    "n": 19443,
+    "pearson_r": -0.006164205117678777,
+    "pearson_p": 0.39007667998743406,
+    "spearman_rho": -0.005839490031590471,
+    "spearman_p": 0.415529052737018,
+    "mean_p2_minus_p1_w": -0.379492980694903,
+    "mean_ratio_p2_p1": 0.8510692373961047
+  },
+  "panel_interaction": [
+    {
+      "metric": "Power",
+      "storm_effect_panel1": 0.003577555359800617,
+      "storm_effect_panel2": -0.000931705164413015,
+      "difference_panel2_minus_panel1": -0.004509260524213632,
+      "interaction_se_hc3": 0.00804456706871521,
+      "interaction_p_hc3": 0.5751146477737669,
+      "ci95_low": -0.020276322250112395,
+      "ci95_high": 0.011257801201685132,
+      "n": 18300
+    },
+    {
+      "metric": "Voltage",
+      "storm_effect_panel1": 0.005157864587474797,
+      "storm_effect_panel2": 0.00254036539195534,
+      "difference_panel2_minus_panel1": -0.002617499195519457,
+      "interaction_se_hc3": 0.0035643303029045353,
+      "interaction_p_hc3": 0.46272976995543624,
+      "ci95_low": -0.009603458218217089,
+      "ci95_high": 0.004368459827178174,
+      "n": 18300
+    },
+    {
+      "metric": "Current",
+      "storm_effect_panel1": 0.00024339984928469242,
+      "storm_effect_panel2": -0.0001961021707543002,
+      "difference_panel2_minus_panel1": -0.00043950202003899264,
+      "interaction_se_hc3": 0.0009909508927796263,
+      "interaction_p_hc3": 0.6573929546776454,
+      "ci95_low": -0.0023817300803348727,
+      "ci95_high": 0.0015027260402568875,
+      "n": 18300
+    }
+  ],
+  "variance_decomposition": [
+    {
+      "panel": "Panel 1",
+      "sd_log_voltage": 0.012535023339202062,
+      "sd_log_current": 0.10153277359307404,
+      "sd_log_power": 0.10231325974888447,
+      "var_share_voltage_pct": 1.5010199013744214,
+      "var_share_current_pct": 98.48013985943919,
+      "covariance_share_pct": 0.018840243105294315,
+      "corr_log_v_log_i": 0.0007747988245910041,
+      "mean_voltage_v": 8.000696152472663,
+      "mean_current_a": 0.30047483657120816
+    },
+    {
+      "panel": "Panel 2",
+      "sd_log_voltage": 0.012301425171123963,
+      "sd_log_current": 0.10117197585721104,
+      "sd_log_power": 0.10209682455706366,
+      "var_share_voltage_pct": 1.4517317957829028,
+      "var_share_current_pct": 98.19649668445183,
+      "covariance_share_pct": 0.35177152133028666,
+      "corr_log_v_log_i": 0.014731246271592537,
+      "mean_voltage_v": 8.100110561296148,
+      "mean_current_a": 0.24993281463837885
+    }
+  ],
+  "condition_anova": [
+    {
+      "family": "Geomagnetic (SYM-H)",
+      "n_bins": 3,
+      "anova_F": 0.699030090381591,
+      "anova_p": 0.4970796741233751,
+      "kruskal_H": 1.3064639416406862,
+      "kruskal_p": 0.5203612636585552,
+      "eta_squared": 7.191150432885763e-05
+    },
+    {
+      "family": "Solar wind speed",
+      "n_bins": 4,
+      "anova_F": 0.6758372446364767,
+      "anova_p": 0.5667272665878595,
+      "kruskal_H": 2.410770050410065,
+      "kruskal_p": 0.4916329301311587,
+      "eta_squared": 0.00010429035876245508
+    },
+    {
+      "family": "P5 proton flux",
+      "n_bins": 4,
+      "anova_F": 0.22931727147592582,
+      "anova_p": 0.8760327836694148,
+      "kruskal_H": 1.1002835315230186,
+      "kruskal_p": 0.7770056384149031,
+      "eta_squared": 3.5389035880254425e-05
+    }
+  ]
+}

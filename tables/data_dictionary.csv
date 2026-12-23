@@ -1,0 +1,33 @@
+source,variable,description,unit,dtype,notes
+Satellite,timestamp,Observation timestamp,UTC,datetime,"1-min sampling, 2024-05-01 00:00 to 2024-05-27 23:55"
+Satellite,v_in_0_mv,Raw panel-1 voltage channel,mV,float,Exactly 1000 x Panel1_Voltage_V
+Satellite,c_in_0_ma,Raw panel-1 current channel,mA,float,Exactly 1000 x Panel1_Current_A
+Satellite,v_in_1_mv,Raw panel-2 voltage channel,mV,float,Exactly 1000 x Panel2_Voltage_V
+Satellite,c_in_1_ma,Raw panel-2 current channel,mA,float,Exactly 1000 x Panel2_Current_A
+Satellite,panel1_voltage_v,Panel 1 voltage,V,float,"Derived = v_in_0/1000; ~8.00 V sunlit, ~0.05 V in eclipse"
+Satellite,panel1_current_a,Panel 1 current,A,float,Derived = c_in_0/1000; 0 in eclipse
+Satellite,panel1_power_w,Panel 1 power,W,float,Derived = V x I (max error 4.7e-9 W)
+Satellite,panel2_voltage_v,Panel 2 voltage,V,float,Derived = v_in_1/1000; ~8.10 V sunlit
+Satellite,panel2_current_a,Panel 2 current,A,float,Derived = c_in_1/1000; 0 in eclipse
+Satellite,panel2_power_w,Panel 2 power,W,float,Derived = V x I
+Satellite,total_solar_power_w,Total solar array power (TARGET),W,float,Exactly Panel1 + Panel2; 0 in eclipse
+Satellite,elapsed_min,Minutes since first timestamp,min,float,Derived; used for orbital phase
+Satellite,orbit_index,Orbital revolution index,count,int,floor(elapsed_min / 90)
+Satellite,orbit_phase_min,Orbital phase within 90-min cycle,min,float,elapsed_min mod 90; 0-89
+Satellite,is_sunlit,Observed illumination state,0/1,int,1 if total power > 0.1 W (gap between 0 and 3.26 W)
+Satellite,is_sunlit_clock,Clock-only sunlight rule,0/1,int,"1 if orbit phase in [1, 45]; 99.33% agreement with observed state"
+Satellite,orbit_boundary,Ambiguous phase-0/45 indicator,0/1,int,1 if phase is exactly 0 or 45 min
+Weather,timestamp,Space-weather observation timestamp,UTC,datetime,5-min sampling; 3 stamps missing; 868 rows untimed and dropped
+Weather,p1 ... p100,GOES integral proton fluxes (6 channels),protons cm^-2 s^-1 sr^-1,float,4 sentinel -100000 values per channel -> NaN
+Weather,"e_8, e4_0",GOES electron fluxes,electrons cm^-2 s^-1 sr^-1,float,100% sentinel -100000 -> columns dropped
+Weather,e2_0,GOES electron flux,electrons cm^-2 s^-1 sr^-1,float,2 sentinel values -> NaN; not used as predictor
+Weather,p5_log,log1p-transformed P5 proton flux,log(1 + pfu),float,Derived; heavy-tailed predictor
+Weather,proton_density_p_cc,Proton density (separate instrument),p/cc,float,292 sentinel -999.9 -> NaN; long gaps; not used as predictor
+Weather,proton_temp_k,Proton temperature,K,float,292 sentinel -1000 -> NaN; long gaps; not used as predictor
+Weather,sw_density_p_cc,Solar-wind plasma density,p/cc,float,Complete after cleaning
+Weather,sw_speed_km_s,Solar-wind bulk speed,km/s,float,Complete; 306-997 km/s
+Weather,sw_temperature_k,Solar-wind plasma temperature,K,float,Complete; not used as predictor
+Weather,"ae_nt, al_nt, au_nt",Auroral electrojet indices,nT,float,AL is negative by definition; AU can be slightly negative
+Weather,"sym_h_nt, sym_d_nt",SYM-H / SYM-D ring-current indices,nT,float,SYM-H reaches -497 nT during 10-13 May storm
+Weather,"asy_h_nt, asy_d_nt",ASY-H / ASY-D asymmetric disturbance indices,nT,float,Complete
+Weather,b_gse_x/y/z_nt,Magnetic field components in GSE frame,nT,float,Bz = b_gse_z_nt is the southward IMF indicator

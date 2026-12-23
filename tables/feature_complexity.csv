@@ -1,0 +1,7 @@
+stage,time_complexity,space_complexity,measured_time_s,notes
+"Feature construction (lags, rolling windows, weather joins)",O(N * L) for L <= 90 fixed lags/windows; effectively O(N),"O(N * F) = O(38,771 x 57) ~ 2.21M cells",0.029477700001734775,All lags are causal shifts ending at t-15 min; rolling windows use only past values.
+"Permutation importance (5 repeats, 57 features, final block)",O(R * F * (N_test + T_fit)); T_fit for HGB,O(F * N_test) predictions plus model,4.281711200001155,Diagnostic only; not used to fit the deployed reference model.
+Orbital-phase reference (90-bin lookup),O(N_train + N_test),O(90) parameters (~360 bytes as float64),,"One group-by mean per phase bin, fitted inside each fold."
+Ridge regression (all features),O(N * F^2 + F^3) with F = 57,O(F) coefficients + O(F^2) solver state,,Linear; scaling fitted inside each fold.
+"Random Forest (300 trees, depth <= 14)",O(T * N * F * log N) approximate training,O(T * nodes) model; 300 x up to ~16k nodes,,Measured fit/predict times are reported per fold in table_model_cv.csv.
+"HistGradientBoosting (300 iterations, 31 leaves)",O(I * L * N * F) with histogram binning,O(I * L) tree nodes + O(N) binned features,,Histogram-based; measured times reported per fold.

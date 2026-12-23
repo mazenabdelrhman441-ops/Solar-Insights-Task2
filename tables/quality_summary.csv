@@ -1,0 +1,19 @@
+dataset,check,before,after,action_or_status
+Satellite CSV,Rows x columns,"38,876 x 12","38,876 x 42",Kept all rows; added derived columns
+Satellite CSV,Time span,2024-05-01 00:00 to 2024-05-27 23:55 UTC,Same,Uniform 1-min steps; final 4 minutes of May 27 absent
+Satellite CSV,Missing cells,0,0 in all telemetry/target columns,No imputation needed for telemetry
+Satellite CSV,Duplicate rows / timestamps,0 / 0,0 / 0,No duplicates
+Satellite CSV,Non-monotonic timestamps,0,0,Sorted and verified
+Satellite CSV,Negative telemetry values,0,0,No negative voltage/current/power
+Satellite CSV,Panel 1 power = V x I,max |err| = 4.69e-09 W,Identity holds,No correction required
+Satellite CSV,Panel 2 power = V x I,max |err| = 4.64e-09 W,Identity holds,No correction required
+Satellite CSV,Total = Panel1 + Panel2,max |err| = 1.00e-09 W,Identity holds,No correction required
+Satellite CSV,Raw vs derived scaling,max |err| <= 5e-10,Exact scaling /1000,Raw channels are redundant copies; kept only for audit
+Satellite CSV,Zero-power eclipse rows,"19,433 (50.0%)",Retained as physical state,"Eclipse is physical, not missing; is_sunlit flag added"
+Satellite CSV,Clock rule vs observed sunlight,259 mismatches,accuracy 99.33%,"Boundary phase jitter kept; clock rule is a feature, not a label"
+Weather XLSX,Rows x columns (raw sheet),"8,641 x 25","7,776 x 23 (incl. p5_log)",Reindexed to 5-min grid; 2 all-sentinel columns dropped; 868 untimed rows dropped
+Weather XLSX,Rows with missing timestamp,868,0,Untimed rows carry SW/geomagnetic values but cannot be aligned; excluded
+Weather XLSX,Expected 5-min timestamps,"7,776","7,776 rows retained","3 missing stamps on May 1 (08:30, 08:35, 09:00)"
+Weather XLSX,"Sentinel cells (-100000, -999.9, -1000)","16,156 cells",Replaced by NaN; E_8/E4_0 dropped,Short gaps interpolated <=15 min; long gaps remain NaN
+Weather XLSX,Duplicate timestamps,0,0,Verified after dropping untimed rows
+Integration,Sampling alignment,Satellite 1-min vs weather 5-min,"38,876 rows; causal backward as-of join",No future weather used; 1-min prepared data saved
